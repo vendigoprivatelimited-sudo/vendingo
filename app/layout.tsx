@@ -25,6 +25,10 @@ export const metadata: Metadata = {
   title: "Vendingo — Vending Machine Business in India | Smart Vending",
   description:
     "Vendingo is building a smart vending network in India with IoT-enabled machines, digital payments, real-time monitoring and managed operations across high-footfall locations.",
+  icons: {
+    icon: [{ url: "/vendingo_mark.png", type: "image/png", sizes: "512x512" }],
+    apple: [{ url: "/vendingo_mark.png", type: "image/png", sizes: "512x512" }],
+  },
   keywords: [
     "Vendingo",
     "vending machine business in India",
